@@ -41,6 +41,50 @@ Kort svar: **komponenterna** har bättre stöd än **paketet**. Singapores toppr
 - Metaanalys specifikt för matematik: utspridning g ≈ 0,28; testeffekten osäkrare i matte (Murray m.fl. 2025).
 - Blandad övning känns svårare och sämre för eleven medan den pågår (Hartwig m.fl. 2022) – vi behöver alltså räkna med att barnet tycker att blandade pass är jobbigare.
 
+### 2.3 Fördjupning från litteraturlistan (SciSpace, december 2026)
+
+Ur `litteratur-singaporemodellen-scispace.md` lästes de texter som säger mest om *hur* man undervisar, inte bara *om* det fungerar. Många träffar i listan är små examensarbeten och aktionsforskning utan kontrollgrupp och har inte använts.
+
+**Stapelmodellens tre grundtyper** (Kaur 2019, ZDM): *del–helhet*, *jämförelse* och *förändring* (före–efter). Jämförelsemodellen används alltid för "fler än/färre än"-uppgifter. Den längre stapeln är den större mängden och skillnaden markeras på den.
+
+**När typerna kommer i Singapore** (Ng 2022; Kaur 2019):
+
+| Singapore | Motsvarar ungefär | Stapelmodellen |
+|---|---|---|
+| P1–P2 | åk 1–2 | Intuitivt, med räknebrickor. Del–helhet vid addition/subtraktion. |
+| **P3** | **åk 3** | **Explicit. Multiplikation och division i textuppgifter. Jämförelse med lång och kort stapel.** |
+| P4 | åk 4 | Bråk i textuppgifter (helheten delas i lika delar). Okänd enhet – början till algebra. |
+| P5–P6 | åk 5–6 | Förhållanden, procent, enkla ekvationer. |
+
+Nivån för åk 3 är alltså: del–helhet och jämförelse med fullt ut, plus multiplikativ jämförelse ("tre gånger så många"). Bråk med stapel kan förberedas men är egentligen nästa steg.
+
+**Så introduceras stapeln konkret** (Ng 2022): lägg ut brickor (5 röda, 2 blå) → rita en rektangel runt varje grupp → ta bort brickorna så att bara rektanglarna med rätt längd finns kvar → koppla till en räknemening. Senare ersätts en känd stapel med "?". Det är concreteness fading i ren form och kan animeras direkt på paddan.
+
+**Små tal i problemlösning.** Även när talområdet är större hålls talen i textuppgifterna små, så att uppmärksamheten ligger på strukturen och inte på uträkningen (Ng 2022).
+
+**Rutinen för att rita en modell** (Preston 2016, efter den kommersiella guiden till metoden; liknande i Kaur 2019 efter Polya):
+1. Läs hela uppgiften.
+2. Vem och vad handlar den om?
+3. Rita en stapel per person/sak.
+4. Skriv in talen och sätt "?" där det okända är.
+5. Räkna bredvid modellen.
+6. Svara med en hel mening.
+
+I Singapores klassrum delas flera elevers ritningar, jämförs och förbättras innan man räknar. Lärarna kräver *inte* stapelmodell på enkla uppgifter – eleverna skriver räknemening direkt och ritar när uppgiften är svår (Kaur 2019).
+
+**Vanliga fel** (Kaur 2019, som sammanfattar Goh 2009 m.fl.):
+- *Översättningsfel*: hittar inte värdet av en enhet, skriver fel räknemening.
+- *Omvandlingsfel* i före–efter-uppgifter: bara en del av förändringen ritas.
+- Felet sitter ofta i *en enda* del av modellen (Ng & Lee 2009) – därför ska återkopplingen peka på den delen.
+
+**Lärdomar från små klassrumsstudier.**
+- Barn som bara fått färdigritade stapelmallar ritade aldrig egna staplar. Vissa barn behövde gå tillbaka till kuber för att förstå kopplingen. Något barn undvek hjälpmedel för att det kändes som "för de som har svårt" (Hofer 2015, Year 1, sju barn).
+- Explicit undervisning – tydlig demonstration, vägledd övning med återkoppling, uttalade krav på behärskning – gjorde metoden tillgänglig för elever med inlärningssvårigheter (Preston 2016, sju elever; Morin m.fl. 2017).
+- I en klusterrandomiserad studie med Inspire Maths i engelska åk 1 (576 elever) syntes en effekt först efter tre terminer, och eleverna i försöksgruppen var *mer negativa* till matte under första terminen (Lindorff, Hall & Sammons 2019). Nytt arbetssätt kan alltså kännas jobbigt i början.
+- En single case-studie med åk 3–4 visade tydlig förbättring på multiplikativa jämförelser och bråkuppgifter när modellritning infördes (Mahoney 2012) – liten studie men samma åldersgrupp och samma uppgiftstyper som vi siktar på.
+
+**CPA i praktiken** (Chang m.fl. 2017; Zapatera 2021): utöver Bruner bygger Singapores sätt på Dienes – *flera konkretiseringar* (samma begrepp med olika material) och *perceptuell variation* – samt Skemps *relationella förståelse* (veta varför, inte bara hur). Chang m.fl. visar lektionsplaner för likvärdiga bråk i P3 (alltså åk 3).
+
 ## 3. Slutsatser för vårt projekt
 
 1. **Varje nytt område följer K → B → A**, och övergångarna ska synas: samma problem visas med föremål, bild och siffror bredvid varandra innan bilden tonas bort.
@@ -49,7 +93,10 @@ Kort svar: **komponenterna** har bättre stöd än **paketet**. Singapores toppr
 4. **Lektionsformen**: ankaruppgift (förälder + barn, prata) → vägledd övning → egen övning. Sajten passar bäst för "jag övar"-delen och för det konkreta/bildmässiga i "vi lär".
 5. **Övningen blandas och sprids ut**: varje övningspass innehåller en del nytt och en del repetition från tidigare veckor.
 6. **Förklara i ord**: uppgifter där svaret är en förklaring eller ritning, inte bara ett tal.
-7. **Var ärlig med förväntningarna**: forskningen lovar inga mirakel. Det som sannolikt gör störst skillnad hemma är regelbundenhet, samtalet med en vuxen och att övningen blandas.
+7. **Stapelmodellen i tre typer och fyra nivåer av stöd**: del–helhet, jämförelse (additiv och multiplikativ), förändring. Stödet tonas ut: färdig modell att märka → delvis ritad → egen ritning → bara räknemening. Det ska alltid gå att gå tillbaka till klossarna.
+8. **Rita-rutinen i sex steg** finns synlig på skärmen och på utskriftsmallen.
+9. **Behärskning innan nästa steg**: t.ex. 4 av 5 rätt vid två olika tillfällen, inte samma dag.
+10. **Var ärlig med förväntningarna**: forskningen lovar inga mirakel. Det som sannolikt gör störst skillnad hemma är regelbundenhet, samtalet med en vuxen och att övningen blandas.
 
 ## 4. Kursplanen – årskurs 3 (Lgr22)
 
@@ -80,6 +127,14 @@ Kontrollera alltid mot källan: <https://www.skolverket.se/> (kursplan Matematik
 - Carbonneau, K. J. m.fl. (2013). A meta-analysis of the efficacy of teaching mathematics with concrete manipulatives. *J. Educational Psychology*.
 - de Koning, B. B. m.fl. (2022). Model method drawing acts as a double-edged sword for solving inconsistent word problems. *Educational Studies in Mathematics*.
 - Fyfe, E. R., McNeil, N. M. & Borjas, S. (2014). Benefits of "concreteness fading" for children's mathematics understanding. *Learning and Instruction*.
+- Chang, S. H. m.fl. (2017). Teaching and learning with concrete-pictorial-abstract sequence: A proposed model.
+- Hofer, C. (2015). The introduction of the Singapore bar model in Year 1 problem solving: a personal reflection. *STeP Journal*.
+- Kaur, B. (2019). The why, what and how of the 'Model' method: a tool for representing and visualising relationships when solving whole number arithmetic word problems. *ZDM*, 51.
+- Lindorff, A., Hall, J. & Sammons, P. (2019). Investigating a Singapore-based mathematics textbook and teaching approach in classrooms in England. *Frontiers in Education*.
+- Mahoney, K. (2012). Effects of Singapore's Model Method on elementary student problem solving performance: Single subject research. Northeastern University.
+- Ng, S. F. (2022). The model method: Crown jewel in Singapore mathematics. *Asian Journal for Mathematics Education*, 1.
+- Preston, A. I. (2016). Effects of Singapore model method with explicit instruction on math problem solving skills of students at risk for or identified with learning disabilities. UNC Charlotte.
+- Zapatera Linares, A. (2021). El método Singapur para el aprendizaje de las matemáticas: enfoque y concreción de un estilo de aprendizaje. *INFAD*.
 - Ginsburg, A. m.fl. (2005). *What the United States can learn from Singapore's world-class mathematics system*. AIR.
 - Hartwig, M. K. m.fl. (2022). Scheduling math practice: Students' underappreciation of spacing and interleaving. *J. Exp. Psychology: Applied*.
 - Jaciw, A. P. m.fl. (2016). Assessing impacts of Math in Focus, a "Singapore Math" program. *J. Research on Educational Effectiveness*.

@@ -21,8 +21,8 @@ Status: förslag, december 2026. Bocka av med `[x]`.
 ## Faser
 
 ### Fas 0 – Förberedelser (en kväll)
-- [ ] Skapa repo och lägg in `CLAUDE.md`, `PLAN.md`, `docs/`.
-- [ ] Bestäm publikt eller privat repo (GitHub Pages gratis kräver publikt – därav regeln om inga personuppgifter).
+- [x] Skapa repo och lägg in `CLAUDE.md`, `PLAN.md`, `docs/`.
+- [x] Gör repot publikt och slå på GitHub Pages (https://ulfboge.github.io/matte-singapore/).
 - [ ] Ta reda på vilket läromedel klassen använder och var de är just nu, så att hemmapassen går i takt eller repeterar.
 - [ ] Kort kartläggning med henne (muntligt, 15 min): talkamrater till 10 och 20, positionssystemet, en textuppgift. Notera vad som sitter.
 
@@ -40,7 +40,12 @@ De interaktiva "konkreta" och "bild"-verktygen. Varje modell visar siffran samti
 - [ ] **Tiobasklossar** (ental, tiotal, hundratal) – dra, växla 10 ental mot ett tiotal.
 - [ ] **Talkamrat** (cirkel–två cirklar) – del–helhet.
 - [ ] **Tallinje** – hopp, avrundning till närmaste tiotal/hundratal.
-- [ ] **Stapelmodell** – dra ut staplar, märk med tal och "?", del–helhet och jämförelse.
+- [ ] **Brickor → stapel** – animation där brickor får en rektangel runt sig och sedan försvinner (concreteness fading). Startpunkt för alla stapeluppgifter.
+- [ ] **Stapelmodell** – dra ut staplar, märk med tal och "?". Typerna del–helhet, jämförelse, gånger-jämförelse, förändring.
+  - Fyra stödnivåer: färdig att märka → delvis ritad → rita själv → bara räknemening.
+  - Knapp "visa med brickor" som går tillbaka ett steg.
+  - Rita-rutinen (6 steg) synlig i kanten.
+  - Rättning som pekar ut vilken del av modellen som inte stämmer.
 - [ ] **Kladdyta** – fri ritning med Pencil, sudd, rensa.
 - [ ] Varje modell finns även som utskriftsmall.
 
@@ -50,10 +55,10 @@ Ordningen följer Singapores progression: taluppfattning först, stapelmodellen 
 1. [ ] Talen 0–1000 och positionssystemet (tiobasklossar, tallinje)
 2. [ ] Talkamrater, tiotalsövergång och huvudräkning 0–20 (grundkrav i åk 3)
 3. [ ] Addition och subtraktion 0–1000, skriftlig metod med växling, rimlighet (krav: skriftligt 0–200)
-4. [ ] Textuppgifter med stapelmodell: del–helhet, sedan jämförelse ("fler än", "färre än" – även lurade varianter)
+4. [ ] Textuppgifter med stapelmodell: del–helhet, sedan jämförelse ("fler än", "färre än" – även lurade varianter), sedan förändring (före–efter). Små tal.
 5. [ ] Multiplikation och division: lika grupper, rader och kolumner, tabellerna 2, 5, 10 → 3, 4 → 6–9; "dubbelt" och "hälften"
-6. [ ] Stapelmodell för multiplikation ("tre gånger så många")
-7. [ ] Enkla bråk: del av helhet och del av antal
+6. [ ] Stapelmodell för multiplikation och division ("tre gånger så många", "dela lika") – det är just detta Singapore lägger i P3, alltså åk 3
+7. [ ] Enkla bråk: del av helhet och del av antal. Bråk med stapel (helheten i lika delar) som förberedelse – i Singapore kommer det i P4
 8. [ ] Mätning: längd, massa, volym, klockan och tid
 9. [ ] Geometri: former, kroppar, symmetri, lägesord
 10. [ ] Algebra: likhetstecknet, obekanta tal (`□ + 7 = 15`), mönster
@@ -73,11 +78,11 @@ Ordningen följer Singapores progression: taluppfattning först, stapelmodellen 
 
 ### Fas 6 – Utvärdera och justera (löpande)
 - [ ] Var tredje vecka: kort koll (10 uppgifter från tidigare områden) – se vad som sitter efter tid, inte direkt efter övning.
+- [ ] Räkna med att det nya arbetssättet kan kännas tyngre de första veckorna (det syntes i en engelsk studie). Utvärdera inte för tidigt.
 - [ ] Fråga henne vad som är roligt och tråkigt. Justera längd och svårighet.
 
 ## Öppna frågor
 
 - Vilket läromedel använder klassen, och vilket område är de på nu?
-- Var ska repot ligga – `C:\Users\galag\GitHub\` som dina andra projekt?
 - Har ni Apple Pencil av vilken generation, och vilken iPadOS-version?
 - Ska sidan ha ett tema som hon väljer (djur, fotboll, rymden)? Lätt att lägga till senare.
