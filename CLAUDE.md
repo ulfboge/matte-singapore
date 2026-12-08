@@ -48,6 +48,12 @@ Pedagogiskt underlag: `docs/forskning-singaporemodellen.md` (sammanfattning) och
 - Tryckytor minst 44×44 px. Stor text (minst 20 px i uppgifter). Fungerar i både stående och liggande läge.
 - Inga hover-beroenden. Inga dialogrutor (`alert`/`confirm`).
 
+## Kommandon
+
+- Tester: `npm test` (Node:s inbyggda testkörare, inga beroenden).
+- Kör lokalt: `python -m http.server 8000` i projektmappen, öppna http://localhost:8000/. ES-moduler fungerar inte via `file://`.
+- Publicering: push till `main` – GitHub Pages bygger själv.
+
 ## Mappstruktur
 
 ```

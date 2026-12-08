@@ -3,40 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Matte">
+  <meta name="theme-color" content="#fbfaf6">
   <title>Matte åk 3</title>
-  <style>
-    :root { --bla: #2f5d8a; --bakgrund: #fbfaf6; --text: #1f2933; }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; padding: 2rem 1.25rem;
-      font: 20px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
-      background: var(--bakgrund); color: var(--text);
-      display: flex; justify-content: center;
-    }
-    main { max-width: 38rem; width: 100%; }
-    h1 { font-size: 2rem; margin: 0 0 .5rem; color: var(--bla); }
-    p { margin: 0 0 1rem; }
-    .staplar { margin: 1.5rem 0; }
-    .rad { display: flex; align-items: center; gap: .75rem; margin-bottom: .5rem; }
-    .namn { width: 3.5rem; }
-    .stapel { height: 2.5rem; border: 2px solid var(--bla); border-radius: 4px; background: #dbe7f3;
-              display: flex; align-items: center; justify-content: center; font-weight: 600; }
-    .liten { font-size: 16px; color: #52606d; }
-    a { color: var(--bla); }
-  </style>
+  <link rel="stylesheet" href="styles/app.css">
 </head>
 <body>
-  <main>
-    <h1>Matte åk 3</h1>
-    <p>Här kommer övningar att finnas snart – med klossar, talkamrater och stapelmodeller.</p>
-
-    <div class="staplar" aria-label="Exempel på stapelmodell: Lisa har 12, Tom har 5 färre">
-      <div class="rad"><span class="namn">Lisa</span><div class="stapel" style="width: 72%">12</div></div>
-      <div class="rad"><span class="namn">Tom</span><div class="stapel" style="width: 42%">?</div></div>
-    </div>
-
-    <p class="liten">Under uppbyggnad. Bygger på Singaporemodellen: konkret – bild – abstrakt.
-      <a href="PLAN">Plan</a> · <a href="docs/forskning-singaporemodellen">Forskningsunderlag</a></p>
+  <main id="app">
+    <noscript>Sidan behöver JavaScript.</noscript>
   </main>
+  <script type="module" src="src/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,69 @@
+@page { size: A4; margin: 14mm; }
+
+:root { --text: #1f2933; --bla: #2f5d8a; --ruta: 9mm; }
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 12pt/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: #eceff2;
+}
+
+/* Kontroller syns bara på skärmen */
+.kontroller {
+  display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center;
+  max-width: 210mm; margin: 0 auto; padding: 1rem;
+  font-size: 18px;
+}
+.kontroller select, .kontroller input, .kontroller button { font: inherit; min-height: 44px; padding: 0 .6rem; }
+.kontroller button { border: 2px solid var(--bla); background: #fff; color: var(--bla); border-radius: 10px; }
+.kontroller button.primar { background: var(--bla); color: #fff; }
+.kontroller .hjalp { flex-basis: 100%; margin: 0; font-size: 15px; color: #52606d; }
+.kontroller a { color: var(--bla); }
+
+/* A4-sidor på skärmen */
+.sida {
+  width: 210mm; min-height: 297mm; margin: 0 auto 1rem; padding: 14mm;
+  background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .15);
+  display: flex; flex-direction: column;
+}
+
+.bladhuvud { display: flex; justify-content: space-between; align-items: flex-start; gap: 8mm; }
+h1 { margin: 0; font-size: 20pt; color: var(--bla); }
+.underrubrik { margin: 1mm 0 0; color: #52606d; }
+.namnrad { display: flex; flex-direction: column; gap: 4mm; padding-top: 2mm; }
+.linje { display: inline-block; width: 55mm; border-bottom: 1px solid var(--text); }
+.linje.kort { width: 35mm; }
+.instruktion { margin: 5mm 0 4mm; }
+
+.bladrutnat {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 7mm 6mm;
+}
+.bladuppgift { position: relative; display: flex; justify-content: center; padding: 2mm 0 0 7mm; }
+.bladuppgift .nr { position: absolute; left: 0; top: 0; font-weight: 700; color: #52606d; }
+
+/* Uppställningen */
+.uppstallning { display: inline-grid; font-size: 17pt; font-weight: 600; font-variant-numeric: tabular-nums; }
+.uppstallning .ruta {
+  width: var(--ruta); height: var(--ruta);
+  display: flex; align-items: center; justify-content: center;
+  border: 0.3mm solid #b8c0c8; margin: 0 -0.3mm -0.3mm 0;
+}
+.uppstallning .minnesrad { height: calc(var(--ruta) * .7); border-style: dashed; }
+.uppstallning .undre { border-bottom: 0.7mm solid var(--text); }
+
+.sagdet { margin-top: 8mm; }
+.sagdet p { margin: 0 0 2mm; }
+.skrivlinje { height: 9mm; border-bottom: 1px solid #9aa5b1; }
+
+.bladfot { margin-top: auto; padding-top: 6mm; font-size: 9pt; color: #7b8794; }
+
+.facit { columns: 2; font-size: 14pt; line-height: 2; font-variant-numeric: tabular-nums; }
+
+@media print {
+  body { background: #fff; }
+  .ingen-utskrift { display: none; }
+  .sida { width: auto; min-height: 269mm; margin: 0; padding: 0; box-shadow: none; }
+  .facitsida { break-before: page; }
+}

@@ -1,0 +1,127 @@
+:root {
+  --bla: #2f5d8a;
+  --bla-ljus: #dbe7f3;
+  --gron: #2e7d4f;
+  --gron-ljus: #e3f2e8;
+  --orange: #a45a13;
+  --orange-ljus: #fbeedd;
+  --bakgrund: #fbfaf6;
+  --kort: #ffffff;
+  --text: #1f2933;
+  --dampad: #52606d;
+  --linje: #d5d9de;
+  --ruta: 2.6rem;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font: 20px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bakgrund);
+  color: var(--text);
+}
+
+#app {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 3rem;
+}
+
+h1 { font-size: 2rem; margin: 0; color: var(--bla); }
+h2 { font-size: 1.4rem; margin: 0 0 .5rem; }
+p { margin: 0 0 .75rem; }
+a { color: var(--bla); }
+
+.topp { margin-bottom: 1rem; }
+.topp.rad { display: flex; justify-content: space-between; align-items: center; }
+.raknare { color: var(--dampad); font-size: 1rem; }
+
+.kort {
+  background: var(--kort);
+  border: 1px solid var(--linje);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.ingress { color: var(--dampad); }
+
+/* Nivåval */
+.nivaer { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .75rem; }
+.nivakort {
+  display: flex; flex-direction: column; align-items: flex-start; gap: .15rem;
+  min-height: 5.5rem; padding: 1rem;
+  border: 2px solid var(--linje); border-radius: 12px; background: #fff;
+  font: inherit; color: inherit; text-align: left; cursor: pointer;
+}
+.nivakort:active { background: var(--bla-ljus); }
+.nivakort.senast { border-color: var(--bla); }
+.nivanamn { font-weight: 700; color: var(--bla); }
+.nivabeskrivning { font-size: 1rem; color: var(--dampad); }
+
+/* Knappar */
+button { font: inherit; touch-action: manipulation; }
+.huvudknapp {
+  min-height: 3.25rem; min-width: 7rem; padding: 0 1.25rem;
+  border: 0; border-radius: 12px; background: var(--bla); color: #fff; font-weight: 700; cursor: pointer;
+}
+.hjalpknapp {
+  min-height: 2.9rem; padding: 0 1rem;
+  border: 2px solid var(--bla); border-radius: 12px; background: #fff; color: var(--bla); cursor: pointer;
+}
+.lank {
+  min-height: 2.75rem; padding: 0 .25rem; border: 0; background: none; color: var(--bla); cursor: pointer;
+}
+.knapprad, .hjalprad { display: flex; flex-wrap: wrap; gap: .75rem; }
+.hjalprad { margin: .75rem 0; }
+
+/* Uppgift */
+.prickar { display: flex; gap: .4rem; justify-content: center; margin-bottom: 1rem; }
+.prick { width: .8rem; height: .8rem; border-radius: 50%; background: var(--linje); }
+.prick.gjord { background: var(--bla); }
+.prick.nu { background: #fff; outline: 3px solid var(--bla); }
+
+.uppgiftsrad { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.uppgiftstext { font-size: 2.6rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.svarsfalt {
+  width: 8.5rem; height: 4.25rem; padding: 0 .5rem;
+  font-size: 2.6rem; font-weight: 600; text-align: center; font-variant-numeric: tabular-nums;
+  border: 3px solid var(--bla); border-radius: 12px; background: #fff; color: var(--text);
+}
+.svarsfalt:focus { outline: 3px solid var(--bla-ljus); outline-offset: 2px; }
+.svarsfalt[readonly] { border-color: var(--linje); }
+
+.aterkoppling { min-height: 1.5em; margin-top: .9rem; font-weight: 600; }
+.aterkoppling.ratt { color: var(--gron); }
+.aterkoppling.fel { color: var(--orange); }
+.aterkoppling.info { color: var(--dampad); }
+
+.ledtrad {
+  padding: .75rem 1rem; border-radius: 10px; background: var(--orange-ljus);
+}
+.uppstallningsruta { margin-top: .75rem; }
+
+.tips { margin-top: 1rem; font-size: 1rem; color: var(--dampad); text-align: center; }
+.sidfot { margin-top: 1.5rem; font-size: 1rem; color: var(--dampad); text-align: center; }
+.stor { font-size: 1.4rem; font-weight: 700; }
+.fraga { padding: .75rem 1rem; border-radius: 10px; background: var(--bla-ljus); }
+
+/* Uppställning (delas med utskriften) */
+.uppstallning {
+  display: inline-grid;
+  font-size: 1.7rem; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.uppstallning .ruta {
+  width: var(--ruta); height: var(--ruta);
+  display: flex; align-items: center; justify-content: center;
+  border: 1px dashed #c8ced6; margin: 0 -1px -1px 0;
+}
+.uppstallning .minnesrad { height: calc(var(--ruta) * .7); font-size: 1rem; color: var(--orange); }
+.uppstallning .undre { border-bottom: 3px solid var(--text); }
+
+@media (max-width: 30rem) {
+  .uppgiftstext, .svarsfalt { font-size: 2.1rem; }
+  .svarsfalt { width: 7rem; }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "matte-singapore",
+  "private": true,
+  "type": "module",
+  "description": "Matematik för åk 3 enligt Singaporemodellen",
+  "scripts": {
+    "test": "node --test"
+  }
+}

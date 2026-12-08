@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Övningsblad – Matte åk 3</title>
+  <link rel="stylesheet" href="styles/print.css">
+</head>
+<body>
+  <div class="kontroller ingen-utskrift">
+    <a href="./">‹ Tillbaka</a>
+    <label>Nivå <select id="niva"></select></label>
+    <label>Bladkod <input id="seed" size="8" autocomplete="off" spellcheck="false"></label>
+    <button id="nytt" type="button">Nytt blad</button>
+    <button id="skrivut" type="button" class="primar">Skriv ut</button>
+    <p class="hjalp">Samma bladkod ger alltid samma uppgifter. Facit kommer på sidan 2.</p>
+  </div>
+
+  <article class="sida">
+    <header class="bladhuvud">
+      <div>
+        <h1 id="rubrik">Plus och minus</h1>
+        <p id="underrubrik" class="underrubrik"></p>
+      </div>
+      <div class="namnrad">
+        <span>Namn: <span class="linje"></span></span>
+        <span>Datum: <span class="linje kort"></span></span>
+      </div>
+    </header>
+    <p class="instruktion">Ställ upp och räkna. Skriv det du växlar i den översta raden.</p>
+
+    <div id="uppgifter" class="bladrutnat"></div>
+
+    <div class="sagdet">
+      <p><strong>Säg det:</strong> Vilken uppgift var svårast? Hur tänkte du?</p>
+      <div class="skrivlinje"></div>
+      <div class="skrivlinje"></div>
+    </div>
+
+    <footer class="bladfot"><span class="bladkod"></span> · <span class="bladlank"></span></footer>
+  </article>
+
+  <article class="sida facitsida">
+    <h1>Facit</h1>
+    <ol id="facit" class="facit"></ol>
+    <footer class="bladfot"><span class="bladkod"></span></footer>
+  </article>
+
+  <script type="module" src="src/utskrift.js"></script>
+</body>
+</html>

@@ -28,11 +28,11 @@ Status: förslag, december 2026. Bocka av med `[x]`.
 
 ### Fas 1 – Minsta fungerande version (1–2 kvällar)
 Mål: hon kan göra ett pass på paddan och ni kan skriva ut ett blad.
-- [ ] Uppgiftsformat (JSON) och seedad slumpgenerator.
-- [ ] En generator: addition och subtraktion med växling, talområde 0–1000.
-- [ ] Svarsfält som fungerar med Scribble; tolkning av svar ("283", "283 ", "två hundra" behöver inte stödjas).
-- [ ] Återkoppling: rätt / ledtråd / försök igen.
-- [ ] `print.html`: ett A4-blad med 12 uppgifter, seed i sidfoten, facit på separat sida.
+- [x] Uppgiftsformat (JSON) och seedad slumpgenerator.
+- [x] En generator: addition och subtraktion med växling, talområde 0–1000.
+- [x] Svarsfält som fungerar med Scribble; tolkning av svar (mellanslag, O→0, l→1). Felanalys: glömd växling, mindre-från-större, glömt minska, fel räknesätt, fel kolumn.
+- [x] Återkoppling: rätt / ledtråd / försök igen.
+- [x] `print.html`: ett A4-blad med 12 uppgifter, seed i sidfoten, facit på separat sida.
 - [ ] **Test på riktig iPad med Pencil.** Kolla särskilt att Scribble tolkar siffror rätt och att svenska fungerar där ord behövs.
 
 ### Fas 2 – Modellerna (2–3 kvällar)
